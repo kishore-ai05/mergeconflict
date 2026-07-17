@@ -1,1 +1,1 @@
-city Bengalore
+city: Bangalore
